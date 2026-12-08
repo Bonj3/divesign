@@ -1,0 +1,17 @@
+[project]
+name = "divesign"
+version = "0.1.0"
+description = "Underwater diver hand-gesture recognition and priority alert dashboard."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-p no:rerunfailures"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

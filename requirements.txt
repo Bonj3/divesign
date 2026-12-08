@@ -1,0 +1,19 @@
+# Computer Vision & Deep Learning
+numpy
+pandas
+pillow
+opencv-python
+torch
+torchvision
+scikit-learn
+
+# Backend API & Streaming
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# Development & Quality
+httpx2
+pytest
+ruff

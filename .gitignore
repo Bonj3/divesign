@@ -1,0 +1,54 @@
+# Datasets and generated artifacts
+dataset/
+data/
+runs/
+checkpoints/
+models/*.pt
+models/*.pth
+models/*.onnx
+*.pt
+*.pth
+*.onnx
+
+# Sample videos and temporary captures
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / React frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+
+# Local databases, logs, and env files
+*.db
+*.sqlite
+*.sqlite3
+logs/
+.env
+.env.*
+!.env.example
+
+# OS, proposal documents, and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+*.docx
+~$*.docx
+.codegraph/
+.vscode/
+.idea/
